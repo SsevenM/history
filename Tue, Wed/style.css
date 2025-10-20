@@ -1,0 +1,41 @@
+html {
+    font-family: caveat;
+    background-image: url(his.png); 
+}
+
+.discovery {
+    color: #7A0D0D;
+    text-align: center;
+}
+
+a {
+    color: darkmagenta;
+    background-color: rgba(0, 0, 0, 0);
+    border: 0px solid white;
+    cursor: pointer;
+    position:relative;
+    padding: 25px;
+}
+
+.vrother {
+    color: #AB8A13;
+}
+.friv{
+    top: 430px;
+    left: 376px;
+}
+
+.YandexGm {
+    top:420px;
+    left: 540px;
+}
+
+.CS {
+    top:365px;
+    left:780px;
+}
+
+.CG {
+    top: 132px;
+    left:1015px;
+}
